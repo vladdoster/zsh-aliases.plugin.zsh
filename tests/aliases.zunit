@@ -155,6 +155,13 @@
     assert "$out" same_as 'open https://github.com/vladdoster/zsh-aliases.plugin.zsh'
 }
 
+@test '? resolves aliases and builtins' {
+    run plugin_run $NO_EZA_DIR '? b; ? cd'
+    assert $state equals 0
+    assert "${lines[1]}" same_as 'b: aliased to builtin cd -'
+    assert "${lines[2]}" same_as 'cd: shell built-in command'
+}
+
 @test 'every alias is defined after sourcing the plugin' {
     local -a expected
     expected=(
