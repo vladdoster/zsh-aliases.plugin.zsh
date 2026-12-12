@@ -1,3 +1,12 @@
+## [1.2.5](https://github.com/vladdoster/zsh-aliases.plugin.zsh/compare/v1.2.4...v1.2.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **aliases:** make eza fall back to ls and stop leaking no_aliases ([#6](https://github.com/vladdoster/zsh-aliases.plugin.zsh/issues/6)) ([8c9af2f](https://github.com/vladdoster/zsh-aliases.plugin.zsh/commit/8c9af2f9560b14dcb01e0503dadde5be21676c79))
+* **aliases:** pass eza-only flags to eza, never to the ls fallback ([3581197](https://github.com/vladdoster/zsh-aliases.plugin.zsh/commit/3581197bbe6447a25dbedb8e0bdef6f114e9db69))
+* **aliases:** resolve ? with builtin which ([#8](https://github.com/vladdoster/zsh-aliases.plugin.zsh/issues/8)) ([d6558fe](https://github.com/vladdoster/zsh-aliases.plugin.zsh/commit/d6558fec541661363790cd0286c57a351e3dc945))
+
 ## [1.2.4](https://github.com/vladdoster/zsh-aliases.plugin.zsh/compare/v1.2.3...v1.2.4) (2026-02-26)
 
 
