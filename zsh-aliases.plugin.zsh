@@ -23,7 +23,7 @@
     alias -- '...'='builtin cd -- ../../ && l'
     alias -- '....'='builtin cd -- ../../../ && l'
     alias -- '.....'='builtin cd -- ../../../../ && l'
-    alias -- '?'='command which'
+    alias -- '?'='builtin which'
     alias b='builtin cd -'
     alias rmr='command rm -rf --'
 
